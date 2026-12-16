@@ -1,0 +1,43 @@
+
+
+Write a Python function that parses a CSV file, computes the mean and standard deviation of every numeric column, and prints a table.
+
+``````
+``````pythonpythonpythonpythonpython
+
+
+
+
+importimportimportimportimportcsvcsvcsvcsvcsvfilefilefilefilefile):):):):):
+
+
+
+
+                numeric numeric numeric numeric numeric numeric and and and and and and and and and and and and and and and
+
+
+
+
+                                    _ _ _ _ _csvcsvcsvcsvcsvcsvcsvcsvcsvcsv
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+defdefdefdefdefdefdefdefdefdef
+
+
+
+
+defdefdefdefdef                                    def def def def def def def def def def
+
+
+
+00000000000)))))00000 = =0 = = = = = = = = = = = = = = = = = = = = = = = = = = =4
+
+
+

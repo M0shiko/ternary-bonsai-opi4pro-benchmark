@@ -1,0 +1,13 @@
+model,scenario,prompt_s,answer_s,total_s
+2B,short,2.4,8.1,10.5
+2B,typical,12.0,16.3,28.2
+2B,long document,48.0,24.4,72.4
+4B,short,6.4,18.8,25.1
+4B,typical,31.9,37.5,69.4
+4B,long document,127.6,56.3,183.9
+9B,short,12.2,31.5,43.7
+9B,typical,61.1,63.0,124.2
+9B,long document,244.6,94.5,339.1
+27B,short,45.1,99.4,144.5
+27B,typical,225.6,198.7,424.3
+27B,long document,902.3,298.1,1200.4

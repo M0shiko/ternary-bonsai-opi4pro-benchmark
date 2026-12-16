@@ -1,0 +1,8 @@
+model,format,params_B,size_GB,bits_per_weight,best_tg128_tps,best_tg_threads,tg_cv_pct,best_pp512_tps,best_pp_threads,effective_GBps_at_best_tg,peak_temp_C,mean_temp_C,min_bigcore_MHz,pct_samples_bigcore_below_rated,telemetry_seconds
+1-bit 1.7B,Q1_0,1.72,0.242,1.13,10.76,4,0.12,42.53,4,2.61,,,,,
+1.7B,PQ2_0 ternary,1.72,0.457,2.13,14.24,2,0.06,45.83,8,6.51,94.6,76.2,1716.0,1.1,639.0
+1-bit 4B,Q1_0,4.02,0.566,1.13,5.2,4,0.08,16.59,4,2.95,,,,,
+4B,PQ2_0 ternary,4.02,1.069,2.13,6.68,2,0.05,16.71,8,7.15,98.2,81.3,780.0,6.0,1605.0
+8B,PQ2_0 ternary,8.19,2.176,2.13,3.76,2,0.29,8.67,6,8.18,100.5,80.4,780.0,3.1,2847.0
+Nanbeige4.3 Q4_K_M,Q4_K_M,4.17,2.79,5.35,1.89,2,0.14,5.03,4,5.29,,,,,
+27B,PQ2_0 ternary,26.9,7.154,2.13,0.96,4,0.1,2.34,8,6.87,101.7,89.8,416.0,10.2,3277.0

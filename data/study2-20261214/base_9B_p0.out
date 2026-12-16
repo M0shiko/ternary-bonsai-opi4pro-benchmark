@@ -1,0 +1,18 @@
+Explain in detail how a CPU cache hierarchy works and why it matters for performance.
+
+<think>
+
+</think>
+
+A CPU cache hierarchy is a fundamental architectural feature designed to bridge the massive speed gap between the processor (CPU) and the main memory (RAM). Without it, modern computers would be significantly slower.
+
+Here is a detailed explanation of how the hierarchy works and why it is critical for performance.
+
+---
+
+### 1. The Core Problem: The Speed Mismatch
+To understand the cache, we must first understand the bottleneck.
+*   **CPU Speed:** Modern CPUs execute billions of instructions per second. They can fetch data from their internal registers in nanoseconds.
+*   **RAM Speed:** Main memory is orders of magnitude slower. It typically takes tens to hundreds of nanoseconds to retrieve a single word of data.
+*   **The Consequence:** If the CPU had to wait for RAM for every single piece of data it needed, it would spend 90–99% of its time idle, waiting
+

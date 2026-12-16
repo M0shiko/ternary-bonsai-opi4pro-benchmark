@@ -1,0 +1,930 @@
+1.01.423.058 I cmn          init: llama threadpool init, n_threads = 2
+1.16.874.411 I cmn          init: llama threadpool init, n_threads = 2
+1.29.745.540 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 21
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 19
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.745.545 E decode: failed to initialize batch
+1.29.745.750 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 21
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 20
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.745.753 E decode: failed to initialize batch
+1.29.745.881 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 21
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 21
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.745.884 E decode: failed to initialize batch
+1.29.906.456 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 21
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 19
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.906.485 E decode: failed to initialize batch
+1.29.906.785 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 23
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 20
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.906.790 E decode: failed to initialize batch
+1.29.906.983 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 23
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 21
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.906.987 E decode: failed to initialize batch
+1.29.907.159 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 23
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 22
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.907.166 E decode: failed to initialize batch
+1.29.907.292 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 23
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 23
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.907.295 E decode: failed to initialize batch
+1.29.987.510 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 21
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 20
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.987.536 E decode: failed to initialize batch
+1.29.987.909 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 24
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 21
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.987.915 E decode: failed to initialize batch
+1.29.988.127 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 24
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 22
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.988.131 E decode: failed to initialize batch
+1.29.988.261 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 24
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 23
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.988.263 E decode: failed to initialize batch
+1.29.988.377 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 24
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 24
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.29.988.380 E decode: failed to initialize batch
+1.30.068.720 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 21
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 21
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.30.068.731 E decode: failed to initialize batch
+1.30.069.032 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 25
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 22
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.30.069.035 E decode: failed to initialize batch
+1.30.069.227 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 25
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 23
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.30.069.231 E decode: failed to initialize batch
+1.30.069.355 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 25
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 24
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.30.069.358 E decode: failed to initialize batch
+1.30.069.473 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 25
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 25
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.30.069.476 E decode: failed to initialize batch
+1.33.155.205 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 26
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 23
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.155.209 E decode: failed to initialize batch
+1.33.155.417 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 26
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 24
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.155.420 E decode: failed to initialize batch
+1.33.155.602 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 26
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 25
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.155.607 E decode: failed to initialize batch
+1.33.155.742 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 26
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 26
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.155.745 E decode: failed to initialize batch
+1.33.236.022 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 26
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 23
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.236.035 E decode: failed to initialize batch
+1.33.236.351 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 27
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 24
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.236.355 E decode: failed to initialize batch
+1.33.236.554 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 27
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 25
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.236.559 E decode: failed to initialize batch
+1.33.236.690 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 27
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 26
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.236.692 E decode: failed to initialize batch
+1.33.236.811 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 27
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 27
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.236.813 E decode: failed to initialize batch
+1.33.317.163 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 26
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 24
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.317.175 E decode: failed to initialize batch
+1.33.317.493 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 28
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 25
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.317.497 E decode: failed to initialize batch
+1.33.317.689 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 28
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 26
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.317.694 E decode: failed to initialize batch
+1.33.317.828 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 28
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 27
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.317.831 E decode: failed to initialize batch
+1.33.317.946 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 28
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 28
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.317.950 E decode: failed to initialize batch
+1.33.398.280 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 26
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 25
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.398.307 E decode: failed to initialize batch
+1.33.398.666 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 29
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 26
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.398.673 E decode: failed to initialize batch
+1.33.398.872 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 29
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 27
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.398.877 E decode: failed to initialize batch
+1.33.399.004 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 29
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 28
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.399.007 E decode: failed to initialize batch
+1.33.399.124 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 29
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 29
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.399.127 E decode: failed to initialize batch
+1.33.479.458 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 26
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 26
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.479.483 E decode: failed to initialize batch
+1.33.479.799 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 30
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 27
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.479.816 E decode: failed to initialize batch
+1.33.480.017 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 30
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 28
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.480.022 E decode: failed to initialize batch
+1.33.480.154 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 30
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 29
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.480.198 E decode: failed to initialize batch
+1.33.480.331 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 30
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 30
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.33.480.334 E decode: failed to initialize batch
+1.36.570.317 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 31
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 28
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.570.321 E decode: failed to initialize batch
+1.36.570.522 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 31
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 29
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.570.526 E decode: failed to initialize batch
+1.36.570.662 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 31
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 30
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.570.665 E decode: failed to initialize batch
+1.36.570.781 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 31
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 31
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.570.785 E decode: failed to initialize batch
+1.36.651.154 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 31
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 28
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.651.181 E decode: failed to initialize batch
+1.36.651.553 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 32
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 29
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.651.571 E decode: failed to initialize batch
+1.36.651.777 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 32
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 30
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.651.781 E decode: failed to initialize batch
+1.36.651.935 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 32
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 31
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.651.940 E decode: failed to initialize batch
+1.36.652.068 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 32
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 32
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.652.071 E decode: failed to initialize batch
+1.36.732.463 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 31
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 29
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.732.475 E decode: failed to initialize batch
+1.36.732.797 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 33
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 30
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.732.800 E decode: failed to initialize batch
+1.36.732.996 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 33
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 31
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.733.000 E decode: failed to initialize batch
+1.36.733.171 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 33
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 32
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.733.176 E decode: failed to initialize batch
+1.36.733.304 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 33
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 33
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.733.306 E decode: failed to initialize batch
+1.36.813.520 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 31
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 30
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.813.544 E decode: failed to initialize batch
+1.36.813.877 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 34
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 31
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.813.882 E decode: failed to initialize batch
+1.36.814.073 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 34
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 32
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.814.078 E decode: failed to initialize batch
+1.36.814.200 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 34
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 33
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.814.203 E decode: failed to initialize batch
+1.36.814.323 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 34
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 34
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.814.326 E decode: failed to initialize batch
+1.36.894.678 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 31
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 31
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.894.690 E decode: failed to initialize batch
+1.36.895.009 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 35
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 32
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.895.013 E decode: failed to initialize batch
+1.36.895.207 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 35
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 33
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.895.212 E decode: failed to initialize batch
+1.36.895.337 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 35
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 34
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.895.340 E decode: failed to initialize batch
+1.36.895.456 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 35
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 35
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.36.895.459 E decode: failed to initialize batch
+1.39.975.376 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 36
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 33
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.39.975.380 E decode: failed to initialize batch
+1.39.975.578 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 36
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 34
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.39.975.583 E decode: failed to initialize batch
+1.39.975.761 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 36
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 35
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.39.975.764 E decode: failed to initialize batch
+1.39.975.920 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 36
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 36
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.39.975.923 E decode: failed to initialize batch
+1.40.056.205 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 36
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 33
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.056.227 E decode: failed to initialize batch
+1.40.056.540 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 37
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 34
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.056.541 E decode: failed to initialize batch
+1.40.056.733 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 37
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 35
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.056.734 E decode: failed to initialize batch
+1.40.056.857 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 37
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 36
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.056.858 E decode: failed to initialize batch
+1.40.057.022 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 37
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 37
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.057.025 E decode: failed to initialize batch
+1.40.137.539 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 36
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 34
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.137.552 E decode: failed to initialize batch
+1.40.137.891 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 38
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 35
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.137.896 E decode: failed to initialize batch
+1.40.138.091 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 38
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 36
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.138.096 E decode: failed to initialize batch
+1.40.138.224 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 38
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 37
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.138.226 E decode: failed to initialize batch
+1.40.138.341 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 38
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 38
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.138.344 E decode: failed to initialize batch
+1.40.218.706 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 36
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 35
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.218.732 E decode: failed to initialize batch
+1.40.219.092 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 39
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 36
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.219.095 E decode: failed to initialize batch
+1.40.219.290 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 39
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 37
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.219.291 E decode: failed to initialize batch
+1.40.219.411 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 39
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 38
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.219.412 E decode: failed to initialize batch
+1.40.219.520 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 39
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 39
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.219.520 E decode: failed to initialize batch
+1.40.299.763 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 36
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 36
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.299.788 E decode: failed to initialize batch
+1.40.300.193 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 40
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 37
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.300.197 E decode: failed to initialize batch
+1.40.300.400 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 40
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 38
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.300.404 E decode: failed to initialize batch
+1.40.300.557 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 40
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 39
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.300.561 E decode: failed to initialize batch
+1.40.300.687 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 40
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 40
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.40.300.690 E decode: failed to initialize batch
+1.43.386.041 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 41
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 38
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.386.045 E decode: failed to initialize batch
+1.43.386.253 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 41
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 39
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.386.256 E decode: failed to initialize batch
+1.43.386.391 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 41
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 40
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.386.393 E decode: failed to initialize batch
+1.43.386.512 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 41
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 41
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.386.515 E decode: failed to initialize batch
+1.43.466.750 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 41
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 38
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.466.777 E decode: failed to initialize batch
+1.43.467.150 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 42
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 39
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.467.151 E decode: failed to initialize batch
+1.43.467.357 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 42
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 40
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.467.358 E decode: failed to initialize batch
+1.43.467.484 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 42
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 41
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.467.484 E decode: failed to initialize batch
+1.43.467.596 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 42
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 42
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.467.597 E decode: failed to initialize batch
+1.43.547.927 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 41
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 39
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.547.940 E decode: failed to initialize batch
+1.43.548.290 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 43
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 40
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.548.293 E decode: failed to initialize batch
+1.43.548.488 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 43
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 41
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.548.492 E decode: failed to initialize batch
+1.43.548.675 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 43
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 42
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.548.680 E decode: failed to initialize batch
+1.43.548.806 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 43
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 43
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.548.809 E decode: failed to initialize batch
+1.43.629.157 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 41
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 40
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.629.182 E decode: failed to initialize batch
+1.43.629.508 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 44
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 41
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.629.509 E decode: failed to initialize batch
+1.43.629.702 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 44
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 42
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.629.703 E decode: failed to initialize batch
+1.43.629.828 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 44
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 43
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.629.828 E decode: failed to initialize batch
+1.43.629.989 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 44
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 44
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.629.991 E decode: failed to initialize batch
+1.43.710.554 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 41
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 41
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.710.569 E decode: failed to initialize batch
+1.43.710.925 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 45
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 42
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.710.929 E decode: failed to initialize batch
+1.43.711.128 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 45
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 43
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.711.133 E decode: failed to initialize batch
+1.43.711.256 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 45
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 44
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.711.260 E decode: failed to initialize batch
+1.43.711.373 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 45
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 45
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.43.711.375 E decode: failed to initialize batch
+1.46.799.414 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 46
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 43
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.799.418 E decode: failed to initialize batch
+1.46.799.670 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 46
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 44
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.799.675 E decode: failed to initialize batch
+1.46.799.843 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 46
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 45
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.799.846 E decode: failed to initialize batch
+1.46.799.974 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 46
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 46
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.799.977 E decode: failed to initialize batch
+1.46.880.354 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 46
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 43
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.880.369 E decode: failed to initialize batch
+1.46.880.733 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 47
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 44
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.880.738 E decode: failed to initialize batch
+1.46.880.926 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 47
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 45
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.880.930 E decode: failed to initialize batch
+1.46.881.059 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 47
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 46
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.881.062 E decode: failed to initialize batch
+1.46.881.216 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 47
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 47
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.881.221 E decode: failed to initialize batch
+1.46.961.547 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 46
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 44
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.961.575 E decode: failed to initialize batch
+1.46.961.911 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 48
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 45
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.961.913 E decode: failed to initialize batch
+1.46.962.159 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 48
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 46
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.962.162 E decode: failed to initialize batch
+1.46.962.299 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 48
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 47
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.962.300 E decode: failed to initialize batch
+1.46.962.413 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 48
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 48
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.46.962.413 E decode: failed to initialize batch
+1.47.042.908 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 46
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 45
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.042.950 E decode: failed to initialize batch
+1.47.043.361 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 49
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 46
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.043.366 E decode: failed to initialize batch
+1.47.043.570 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 49
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 47
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.043.574 E decode: failed to initialize batch
+1.47.043.707 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 49
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 48
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.043.710 E decode: failed to initialize batch
+1.47.043.850 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 49
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 49
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.043.855 E decode: failed to initialize batch
+1.47.124.053 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 46
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 46
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.124.064 E decode: failed to initialize batch
+1.47.124.435 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 50
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 47
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.124.439 E decode: failed to initialize batch
+1.47.124.640 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 50
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 48
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.124.645 E decode: failed to initialize batch
+1.47.124.820 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 50
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 49
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.124.825 E decode: failed to initialize batch
+1.47.124.955 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 50
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 50
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.47.124.959 E decode: failed to initialize batch
+1.50.204.781 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 51
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 48
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.204.785 E decode: failed to initialize batch
+1.50.204.990 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 51
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 49
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.204.995 E decode: failed to initialize batch
+1.50.205.128 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 51
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 50
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.205.131 E decode: failed to initialize batch
+1.50.205.249 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 51
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 51
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.205.251 E decode: failed to initialize batch
+1.50.285.571 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 51
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 48
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.285.586 E decode: failed to initialize batch
+1.50.286.005 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 52
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 49
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.286.008 E decode: failed to initialize batch
+1.50.286.206 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 52
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 50
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.286.211 E decode: failed to initialize batch
+1.50.286.335 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 52
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 51
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.286.338 E decode: failed to initialize batch
+1.50.286.450 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 52
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 52
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.286.453 E decode: failed to initialize batch
+1.50.366.807 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 51
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 49
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.366.832 E decode: failed to initialize batch
+1.50.367.180 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 53
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 50
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.367.182 E decode: failed to initialize batch
+1.50.367.380 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 53
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 51
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.367.427 E decode: failed to initialize batch
+1.50.367.567 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 53
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 52
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.367.568 E decode: failed to initialize batch
+1.50.367.684 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 53
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 53
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.367.684 E decode: failed to initialize batch
+1.50.448.033 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 51
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 50
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.448.046 E decode: failed to initialize batch
+1.50.448.560 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 54
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 52
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.448.564 E decode: failed to initialize batch
+1.50.448.759 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 54
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 53
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.448.764 E decode: failed to initialize batch
+1.50.448.888 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 54
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 54
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.50.448.890 E decode: failed to initialize batch
+1.53.622.455 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 56
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 53
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.622.460 E decode: failed to initialize batch
+1.53.622.672 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 56
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 54
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.622.675 E decode: failed to initialize batch
+1.53.622.808 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 56
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 55
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.622.811 E decode: failed to initialize batch
+1.53.622.928 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 56
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 56
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.622.931 E decode: failed to initialize batch
+1.53.703.401 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 56
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 53
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.703.417 E decode: failed to initialize batch
+1.53.703.828 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 57
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 54
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.703.832 E decode: failed to initialize batch
+1.53.704.031 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 57
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 55
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.704.036 E decode: failed to initialize batch
+1.53.704.219 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 57
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 56
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.704.225 E decode: failed to initialize batch
+1.53.704.361 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 57
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 57
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.704.364 E decode: failed to initialize batch
+1.53.784.694 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 56
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 54
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.784.708 E decode: failed to initialize batch
+1.53.785.088 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 58
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 55
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.785.092 E decode: failed to initialize batch
+1.53.785.288 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 58
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 56
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.785.293 E decode: failed to initialize batch
+1.53.785.418 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 58
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 57
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.785.421 E decode: failed to initialize batch
+1.53.785.576 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 58
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 58
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.785.581 E decode: failed to initialize batch
+1.53.865.914 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 56
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 55
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.865.928 E decode: failed to initialize batch
+1.53.866.319 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 59
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 56
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.866.322 E decode: failed to initialize batch
+1.53.866.515 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 59
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 57
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.866.520 E decode: failed to initialize batch
+1.53.866.643 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 59
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 58
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.866.646 E decode: failed to initialize batch
+1.53.866.760 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 59
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 59
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.866.763 E decode: failed to initialize batch
+1.53.947.021 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 56
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 56
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.947.035 E decode: failed to initialize batch
+1.53.947.466 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 60
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 57
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.947.473 E decode: failed to initialize batch
+1.53.947.676 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 60
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 58
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.947.681 E decode: failed to initialize batch
+1.53.947.824 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 60
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 59
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.947.828 E decode: failed to initialize batch
+1.53.947.949 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 60
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 60
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.53.947.951 E decode: failed to initialize batch
+1.57.027.643 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 61
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 58
+ for M-RoPE, it is required that the position satisfies: X < Y
+1.57.027.648 E decode: failed to initialize batch
+1.57.027.658 I encoded   17 tokens in    9.222 seconds, speed:    1.843 t/s
+1.57.027.662 I decoded   42 tokens in   30.708 seconds, speed:    1.368 t/s
+1.57.027.664 I 
+1.57.027.665 I n_draft   = 4
+1.57.027.708 I n_predict = 42
+1.57.027.710 I n_drafted = 156
+1.57.027.710 I n_accept  = 2
+1.57.027.711 I accept    = 1.282%
+1.57.027.711 I 
+1.57.027.712 I draft:
+
+1.57.027.728 I 
+1.57.027.729 I target:
+
+1.57.027.735 I common_perf_print:    sampling time =       6.26 ms
+1.57.027.736 I common_perf_print:    samplers time =       0.25 ms /    42 tokens
+1.57.027.739 I common_perf_print:        load time =   63659.57 ms
+1.57.027.740 I common_perf_print: prompt eval time =   33258.85 ms /    62 tokens (  536.43 ms per token,     1.86 tokens per second)
+1.57.027.742 I common_perf_print:        eval time =       0.00 ms /     1 runs   (    0.00 ms per token,      inf tokens per second)
+1.57.027.743 I common_perf_print:       total time =   51128.79 ms /    63 tokens
+1.57.027.749 I common_perf_print: unaccounted time =   17863.68 ms /  34.9 %      (total - sampling - prompt eval - eval) / (total)
+1.57.027.750 I common_perf_print:    graphs reused =          8
+1.57.027.751 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

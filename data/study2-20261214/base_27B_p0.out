@@ -1,0 +1,7 @@
+Explain in detail how a CPU cache hierarchy works and why it matters for performance.
+
+<think>
+The user is asking for a detailed explanation of CPU cache hierarchy and its importance for performance. This is a computer architecture topic. Let me organize my thoughts to cover:
+
+1. The memory hierarchy problem (why caches exist)
+
